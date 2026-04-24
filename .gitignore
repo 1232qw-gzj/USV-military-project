@@ -1,0 +1,60 @@
+# ====== 操作系统垃圾文件 ======
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ====== IDE / 编辑器 ======
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ====== Python ======
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+.env
+*.egg-info/
+dist/
+build/
+
+# ====== ROS / 构建产物 ======
+build/
+devel/
+install/
+log/
+*.bag
+
+# ====== 大型数据文件 ======
+*.mp4
+*.avi
+*.mkv
+*.h264
+*.bin
+*.dat
+*.log
+
+# ====== 敏感文件 ======
+*secret*
+*confidential*
+*涉密*
+*保密*
+*机密*
+credentials.json
+config_private.yaml
+
+# ====== 飞控日志 ======
+*.BIN
+*.tlog
+logs/
+
+# ====== 个人私有笔记 ======
+private/
+draft/
+
+# ====== 本次用的一次性脚本 ======
+setup.sh
